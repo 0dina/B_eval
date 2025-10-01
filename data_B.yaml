@@ -1,0 +1,16 @@
+path: /Users/dina/Desktop/B/B_eval
+train: images
+val: images
+test: images
+nc: 10
+names:
+  0: 30km_limit
+  1: 50km_limit
+  2: crosswalk
+  3: kidprotectzone
+  4: noparking
+  5: nouturn
+  6: oneway
+  7: slow
+  8: stop
+  9: uturn
