@@ -1,16 +1,15 @@
-path: /Users/dina/Desktop/B/B_eval
+path: C:\Users\82108\Documents\GitHub\B_eval
 train: images
 val: images
 test: images
-nc: 10
+
+nc: 8
 names:
   0: 30km_limit
   1: 50km_limit
   2: crosswalk
   3: kidprotectzone
   4: noparking
-  5: nouturn
+  5: stop
   6: oneway
   7: slow
-  8: stop
-  9: uturn
